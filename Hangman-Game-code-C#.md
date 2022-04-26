@@ -108,27 +108,27 @@ namespace Hangman
 
                                 if (remaiAttem < 5)
                                 {
-                                    drawHangman += "--------\n";
+                                    drawHangman += @"--------\n";
                                 }
 
                                 if (remaiAttem < 4)
                                 {
-                                    drawHangman += "       |\n";
+                                    drawHangman += @"       |\n";
                                 }
 
                                 if (remaiAttem < 3)
                                 {
-                                    drawHangman += "       O\n";
+                                    drawHangman += @"       O\n";
                                 }
 
                                 if (remaiAttem < 2)
                                 {
-                                    drawHangman += "      /|\ \n";
+                                    drawHangman += @"      /|\ \n";
                                 }
 
                                 if (remaiAttem == 0)
                                 {
-                                    drawHangman += "      / \ \n";
+                                    drawHangman += @"      / \ \n";
                                 }
 
                                 return drawHangman;
